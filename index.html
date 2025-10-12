@@ -5,22 +5,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portofolio</title>
     <link rel="icon" href="https://tse1.mm.bing.net/th/id/OIP.KkLXsnS7ltjMCXZVUne-qAHaHa?pid=Api&P=0&h=180">
+    <link rel="stylesheet" href="style.css"> 
 </head>
 <body>
-    <h1 id="top">Vijaya Bhaskar - Full Stack Developer</h1>
-    <p>Welcome to my portofolio website! Use the navigation below to explore</p>
-    <ul>
-        <li><a href="#about">About Me</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#project">Projects</a></li>
-        <li><a href="#phone">Contact</a></li>
-        <li><a href="./assets/vijayResume.pdf" download>Download Resume</a></li>
-    </ul>
-    <h2 id="about">About Me</h2>
+    <main class="container">
+  <video class="vid" src="./assets/Vijaya Bhasakar.mp4" autoplay loop muted ></video>
+      <header >
+      <nav>
+          <ul class="navlist">
+          <li class="navlist"><a class="navhyper" href="#about">About Me</a></li>
+          <li class="navlist"><a class="navhyper" href="#skills">Skills</a></li>
+          <li class="navlist"><a class="navhyper" href="#project">Projects</a></li>
+          <li class="navlist"><a class="navhyper" href="#phone">Contact</a></li>
+          <li class="navlist"><a class="navhyper" href="./assets/vijayResume.pdf" download>Download Resume</a></li>
+      </ul>
+      </nav>
+     <h1 class="maintitle" id="top">Vijaya Bhaskar - Full Stack Developer</h1>
+    <p class="parainfo">Welcome to my portofolio website! Use the navigation below to explore</p>
+   </header>
+   <section>
+     <h2 id="about">About Me</h2>
     <p>I am a passionate Full Stack Developer with expertise in both frontend and backend technologies . 
         You can check my Github profile for open source contributions:</p>
     <p><a href="https://github.com/Vijayaroyal" target="_blank">Visit My Github</a></p>
-
+   </section>
+<section>
+    
     <h2 id="skills">Skills</h2>
     <ul>
         <li>HTML, CSS, JavaScript</li>
@@ -44,7 +54,9 @@
         <dt>CI/CD</dt>
         <dd>Continous Integration and Continous Deployment practices.</dfn>
     </dl>
-    <h2 id="project">Projects</h2>
+</section>
+    <section>
+        <h2 id="project">Projects</h2>
     <ul>
         <li><a href="">Task Manager App</a></li>
         <li><a href="">Weather Dashboard</a></li>
@@ -54,6 +66,8 @@
         <li>Email:<a href="mailto:settyvijayabhaskar@gmail.com">settyvijayabhaskar@gmail.com</a></li>
         <li>Phone:<a href="tel:+91 8328340281">+91 8328340281</a></li>
     </ul>
+    </section>
+    <footer>
     <span>Connect with me via:</span>
     <a href="https://www.linkedin.com/in/s-vijaya-bhaskar-475772254" target="_blank"> <img src="./assets/linkedin.png" alt="Image not found"height="35px" width="35px" /></a>
     &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
@@ -61,5 +75,7 @@
     &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
     <a href="https://x.com/VijayaB30361672" target="_blank"><img src="./assets/twitter.png" alt="Image not found"height="35px" width="35px" /></a>
     <p><a href="#top"><img src="./assets/arrow.png" alt="" height="20px" width="20px"  >Back to top</a></p>
+    </footer>
+    </main>
 </body>
 </html>
